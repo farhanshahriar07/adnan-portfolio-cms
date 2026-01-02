@@ -1,0 +1,42 @@
+# --- Python environment ---
+# Ignore the virtual environment folder (often named venv or .venv)
+venv/
+.venv/
+env/
+ENV/
+
+# --- Flask specific ---
+# Ignore local environment variables (where your SECRET_KEY is kept)
+.env
+.flaskenv
+
+# Ignore the instance folder (Flask's local configuration and data)
+instance/
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Testing and Coverage ---
+# Ignore test cache and coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Distribution / Packaging ---
+dist/
+build/
+*.egg-info/
+
+# --- IDEs / Editors ---
+# Ignore settings for common editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
